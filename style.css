@@ -73,3 +73,13 @@ footer .brand { font-size: 1.1rem }
   .plot img { animation: settle 1.3s ease-out both }
   @keyframes settle { from { opacity: .3; transform: translateY(8px) } to { opacity: 1; transform: none } }
 }
+.skip:hover { color: var(--bg); text-decoration: underline }
+@media (max-width: 319px) {
+  .wrap { overflow-wrap: anywhere; hyphens: auto }
+  .hero, .topics, .project { grid-template-columns: minmax(0, 1fr) }
+  h1 { font-size: clamp(2rem, 17vw, 3.5rem) }
+  h2 { font-size: 1.8rem }
+  .button { max-width: 100%; gap: .4rem; padding-inline: .65rem }
+  .bar, figcaption { flex-wrap: wrap }
+  .topics article { padding-inline: .8rem }
+}
